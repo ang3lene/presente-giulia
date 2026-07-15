@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>for my gf</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===========================
+   CONFIGURAÇÕES GERAIS
+=========================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+
+background:#090909;
+color:white;
+overflow-x:hidden;
+
+}
+
+/* Fundo com brilho vermelho */
+
+body::before{
+
+content:"";
+position:fixed;
+width:700px;
+height:700px;
+background:red;
+filter:blur(250px);
+opacity:.15;
+left:-150px;
+top:-150px;
+z-index:-2;
+
+}
+
+body::after{
+
+content:"";
+position:fixed;
+width:600px;
+height:600px;
+background:#ff0000;
+filter:blur(220px);
+opacity:.10;
+right:-180px;
+bottom:-150px;
+z-index:-2;
+
+}
+
+/* ===========================
+TELA DE ABERTURA
+=========================== */
+
+#intro{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+background:#090909;
+
+z-index:999;
+
+transition:1.2s;
+
+}
+
+.present{
+
+width:350px;
+
+padding:45px;
+
+background:#111;
+
+border-radius:25px;
+
+border:2px solid red;
+
+box-shadow:0 0 40px rgba(255,0,0,.35);
+
+text-align:center;
+
+animation:pulse 2s infinite;
+
+}
+
+.present h1{
+
+font-size:34px;
+margin-bottom:15px;
+
+}
+
+.present p{
+
+color:#cfcfcf;
+margin-bottom:35px;
+
+}
+
+button{
+
+padding:15px 40px;
+
+background:red;
+
+border:none;
+
+color:white;
+
+font-size:18px;
+
+border-radius:50px;
+
+cursor:pointer;
+
+transition:.4s;
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+
+box-shadow:0 0 25px red;
+
+}
+
+@keyframes pulse{
+
+50%{
+
+transform:scale(1.03);
+
+}
+
+}
+
+/* ===========================
+PÁGINA PRINCIPAL
+=========================== */
+
+main{
+
+display:none;
+
+animation:fade 2s;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+transform:translateY(50px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+.container{
+
+width:90%;
+max-width:1100px;
+
+margin:auto;
+
+padding:70px 20px;
+
+text-align:center;
+
+}
+
+.heart{
+
+font-size:70px;
+
+animation:heart 1.2s infinite;
+
+color:red;
+
+}
+
+@keyframes heart{
+
+50%{
+
+transform:scale(1.2);
+
+}
+
+}
+
+h2{
+
+font-size:55px;
+
+margin-top:20px;
+
+}
+
+.data{
+
+margin-top:20px;
+
+font-size:20px;
+
+color:#bfbfbf;
+
+}
+
+/* CONTADOR */
+
+.cards{
+
+display:flex;
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+gap:20px;
+
+margin-top:60px;
+
+}
+
+.card{
+
+width:180px;
+
+background:#111;
+
+border:1px solid rgba(255,0,0,.3);
+
+border-radius:25px;
+
+padding:30px;
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 0 30px rgba(255,0,0,.4);
+
+}
+
+.numero{
+
+font-size:55px;
+
+font-weight:bold;
+
+color:red;
+
+}
+
+.texto{
+
+margin-top:10px;
+
+letter-spacing:3px;
+
+color:#aaa;
+
+}
+
+/* RELÓGIO */
+
+.relogio{
+
+margin-top:50px;
+
+font-size:45px;
+
+font-weight:bold;
+
+color:red;
+
+}
+
+/* CORAÇÕES */
+
+.coracao{
+
+position:fixed;
+
+bottom:-50px;
+
+font-size:25px;
+
+color:red;
+
+animation:subir linear infinite;
+
+pointer-events:none;
+
+}
+
+@keyframes subir{
+
+0%{
+
+transform:translateY(0);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh);
+
+opacity:0;
+
+}
+
+}
+
+@media(max-width:700px){
+
+h2{
+
+font-size:38px;
+
+}
+
+.card{
+
+width:140px;
+
+}
+
+.numero{
+
+font-size:40px;
+
+}
+
+.relogio{
+
+font-size:30px;
+
+}
+
+}
+.galeria{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:50px;
+
+}
+
+.galeria img{
+
+width:100%;
+height:280px;
+object-fit:cover;
+
+border-radius:20px;
+
+border:2px solid rgba(255,0,0,.25);
+
+transition:.4s;
+
+cursor:pointer;
+
+}
+
+.galeria img:hover{
+
+transform:scale(1.05);
+
+box-shadow:0 0 30px red;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="intro">
+
+<div class="present">
+
+<h1>❤️</h1>
+
+<h2 style="font-size:28px;">Bem-vinda, Giulia! Lulu fez um presente para você.</h2>
+
+</p>Clique no botão abaixo para abrir.</p>
+
+<button onclick="abrir()">Abrir Presente</button>
+
+</div>
+
+</div>
+
+<main id="site">
+
+<section class="container">
+
+<div class="heart">❤️</div>
+
+<h2>pra gigi com muito amor</h2>
+
+<p class="data">estamos juntos desde 15/06/2026</p>
+
+<div class="cards">
+
+<div class="card">
+
+<div class="numero" id="anos">0</div>
+
+<div class="texto">ANOS</div>
+
+</div>
+
+<div class="card">
+
+<div class="numero" id="meses">0</div>
+
+<div class="texto">MESES</div>
+
+</div>
+
+<div class="card">
+
+<div class="numero" id="dias">0</div>
+
+<div class="texto">DIAS</div>
+
+</div>
+
+<div class="card">
+
+<div class="numero" id="horas">00</div>
+
+<div class="texto">HORAS</div>
+
+</div>
+
+</div>
+
+<div class="relogio" id="relogio">
+
+00:00:00
+
+</div>
+
+</section>
+<!-- ==========================
+NOSSA MÚSICA
+=========================== -->
+
+<section class="container">
+
+    <h2>🎵 Nossa Música</h2>
+
+    <p style="margin-top:15px;color:#bfbfbf;">
+        The Only Exception - Paramore
+    </p>
+
+    <div style="margin-top:35px;">
+
+        <iframe style="border-radius:20px"
+        src="https://open.spotify.com/embed/track/7JIuqL4ZqkpfGKQhYlrirs?utm_source=generator"
+        width="100%"
+        height="152"
+        frameBorder="0"
+        allowfullscreen=""
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy">
+        </iframe>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================
+CARTA
+=========================== -->
+
+<section class="container">
+
+<h2>💌 Uma carta para você</h2>
+
+<div class="card" style="width:100%;max-width:800px;margin:auto;margin-top:40px;padding:40px;">
+
+<p id="carta" style="font-size:20px;line-height:40px;color:#DDD;">
+
+Oiii lindaaa!
+
+então, nao sei se peguei mt pesado na cartinha maaass KKKKKKKKKKKKKKK
+esse é o seu presente amor, sei que nao é muita coisa mas isso é pra você enquanto nao estamos juntos.
+prometo te fazer muito feliz, nao importa o motivo. estarei aqui nos seus momentos bons e nos seus momentos ruins, nos dias mais difíceis até os melhores dias da sua vida.
+"ah, meu presente nao ta tao bom, mimimi" eu nao me importo, meu bem. o que importa é que você me ama, eu te amo e que estaremos juntos pra sempre. Eu te amo infinitamente meu amor, conte cmg pra oq quiser. você é muito especial pra mim!!!
+
+
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- ==========================
+MURAL DE FOTOS
+=========================== -->
+
+<section class="container">
+
+<h2>EU TE AMO MUITO, LINDA!!!!</h2>
+
+</p style="margin-top:15px;color:#bfbfbf;">
+minhas fotos favoritas, por enquanto.
+</p>
+
+<div class="galeria">
+
+<img src="fotos/foto1.jpg">
+
+<img src="fotos/foto2.jpg">
+
+<img src="fotos/foto3.jpg">
+
+<img src="fotos/foto4.jpg">
+
+<img src="fotos/foto5.jpg">
+
+<img src="fotos/foto6.jpg">
+
+<img src="fotos/foto7.jpg">
+
+<img src="fotos/foto8.jpg">
+
+</div>
+
+</section>
+</main>
+
+<script>
+
+function abrir(){
+
+document.getElementById("intro").style.opacity="0";
+
+setTimeout(()=>{
+
+document.getElementById("intro").style.display="none";
+
+document.getElementById("site").style.display="block";
+
+},1000);
+
+}
+
+/* Cria corações flutuando */
+
+setInterval(()=>{
+
+const h=document.createElement("div");
+
+h.className="coracao";
+
+h.innerHTML="❤️";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.animationDuration=(5+Math.random()*6)+"s";
+
+h.style.fontSize=(15+Math.random()*25)+"px";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+
+h.remove();
+
+},11000);
+
+},400);
+
+
+// Data do início do relacionamento
+const inicio = new Date("2026-06-15T00:00:00");
+
+// Abrir o presente
+function abrir(){
+
+    document.getElementById("intro").style.opacity="0";
+
+    setTimeout(()=>{
+        document.getElementById("intro").style.display="none";
+        document.getElementById("site").style.display="block";
+    },1000);
+
+}
+
+// Atualiza o contador
+function atualizar(){
+
+    const agora = new Date();
+
+    let anos = agora.getFullYear() - inicio.getFullYear();
+    let meses = agora.getMonth() - inicio.getMonth();
+    let dias = agora.getDate() - inicio.getDate();
+
+    if(dias < 0){
+        meses--;
+
+        const ultimoMes = new Date(
+            agora.getFullYear(),
+            agora.getMonth(),
+            0
+        );
+
+        dias += ultimoMes.getDate();
+    }
+
+    if(meses < 0){
+        anos--;
+        meses += 12;
+    }
+
+    const horas = String(agora.getHours()).padStart(2,"0");
+    const minutos = String(agora.getMinutes()).padStart(2,"0");
+    const segundos = String(agora.getSeconds()).padStart(2,"0");
+
+    document.getElementById("anos").textContent = anos;
+    document.getElementById("meses").textContent = meses;
+    document.getElementById("dias").textContent = dias;
+    document.getElementById("horas").textContent = horas;
+
+    document.getElementById("relogio").textContent =
+        horas + ":" + minutos + ":" + segundos;
+
+}
+
+setInterval(atualizar,1000);
+
+atualizar();
+
+// Corações flutuando
+
+setInterval(()=>{
+
+    const h = document.createElement("div");
+
+    h.className="coracao";
+
+    h.innerHTML="❤️";
+
+    h.style.left=Math.random()*100+"vw";
+
+    h.style.animationDuration=(5+Math.random()*5)+"s";
+
+    h.style.fontSize=(15+Math.random()*20)+"px";
+
+    document.body.appendChild(h);
+
+    setTimeout(()=>{
+        h.remove();
+    },10000);
+
+},400);
+
+</script>
+
+</body>
+</html>
